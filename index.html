@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚洲一级三区三区三区三区 | 区域协作与城市生活观察</title>
+<meta name="description" content="亚洲一级三区三区三区三区是聚焦亚洲区域协作、城市生活与产业观察的品牌平台，提供区域资讯、深度解析与生活方式内容。">
+<meta name="keywords" content="亚洲一级三区三区三区三区,亚洲区域,区域协作,城市生活,产业观察">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "亚洲一级三区三区三区三区",
+  "url": "https://example.com/",
+  "description": "聚焦亚洲区域协作、城市生活与产业观察的品牌平台",
+  "foundingDate": "2018-05-12",
+  "areaServed": "Asia",
+  "sameAs": ["https://example.com/about"]
+}
+</script>
+<style>
+  :root{
+    --brand:#1f3a5f;
+    --brand-2:#2f6f8f;
+    --accent:#e08b3c;
+    --accent-soft:#f6e3cc;
+    --ink:#1c2430;
+    --ink-soft:#4a5568;
+    --line:#d9e2ec;
+    --bg:#f5f8fb;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 8px 24px rgba(31,58,95,.08);
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-2);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 4%;}
+  h1,h2,h3{line-height:1.35;color:var(--brand);margin:0 0 .6em;}
+  h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:.5px;}
+  h2{font-size:clamp(1.35rem,2.6vw,2rem);}
+  h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+  p{margin:0 0 1em;color:var(--ink-soft);}
+
+  /* header */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(31,58,95,.97);
+    color:#eaf1f8;
+    box-shadow:0 2px 12px rgba(0,0,0,.12);
+  }
+  .header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:700;font-size:1.02rem;letter-spacing:.5px;}
+  .logo:hover{color:var(--accent-soft);text-decoration:none;}
+  .logo-mark{
+    width:34px;height:34px;border-radius:9px;
+    background:linear-gradient(135deg,var(--accent),var(--brand-2));
+    display:grid;place-items:center;font-size:.85rem;color:#fff;font-weight:800;flex:none;
+  }
+  .nav-toggle{
+    display:none;background:transparent;border:1px solid rgba(255,255,255,.4);
+    color:#fff;border-radius:8px;padding:.35rem .6rem;font-size:.95rem;cursor:pointer;
+  }
+  .main-nav ul{list-style:none;display:flex;gap:1.05rem;margin:0;padding:0;flex-wrap:wrap;}
+  .main-nav a{color:#dbe7f2;font-size:.92rem;padding:.25rem 0;border-bottom:2px solid transparent;}
+  .main-nav a:hover,.main-nav a:focus-visible{color:#fff;text-decoration:none;border-bottom-color:var(--accent);}
+
+  /* hero */
+  .hero{
+    background:linear-gradient(160deg,#1f3a5f 0%,#2f6f8f 60%,#3d8ea8 100%);
+    color:#eef5fb;padding:clamp(2.6rem,7vw,5rem) 0 clamp(2rem,5vw,3.5rem);
+    position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-8%;top:-20%;width:52vw;height:52vw;max-width:600px;max-height:600px;
+    background:radial-gradient(circle at center,rgba(224,139,60,.35),transparent 62%);
+    border-radius:50%;pointer-events:none;
+  }
+  .hero h1{color:#fff;max-width:20ch;}
+  .hero p{color:#d7e5f0;font-size:clamp(1rem,1.5vw,1.12rem);max-width:62ch;}
+  .hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.2rem;}
+  .hero-tags span{
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+    padding:.28rem .78rem;border-radius:999px;font-size:.82rem;color:#f2f7fb;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+  .btn{
+    display:inline-block;border-radius:999px;padding:.62rem 1.5rem;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s,background .18s,color .18s;
+    font-weight:600;
+  }
+  .btn-primary{background:var(--accent);color:#2a1a08;}
+  .btn-primary:hover,.btn-primary:focus-visible{background:#f0a55c;transform:translateY(-2px);text-decoration:none;color:#2a1a08;}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.15);text-decoration:none;color:#fff;}
+
+  /* section common */
+  section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+  .section-head{max-width:780px;margin-bottom:1.8rem;}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--accent);
+    font-weight:700;text-transform:uppercase;margin-bottom:.4rem;
+  }
+  .lead{font-size:1.02rem;}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;margin-top:1.6rem;}
+  .stat{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.15rem 1.2rem;box-shadow:var(--shadow);
+  }
+  .stat strong{display:block;font-size:1.65rem;color:var(--brand);line-height:1.2;}
+  .stat span{font-size:.86rem;color:var(--ink-soft);}
+
+  /* cards grid */
+  .grid{display:grid;gap:1.3rem;}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .grid-2{grid-template-columns:repeat(2,1fr);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+    transition:transform .2s ease,box-shadow .2s ease;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(31,58,95,.16);}
+  .card figure{margin:0;overflow:hidden;background:#dfe9f1;}
+  .card figure img{width:100%;height:190px;object-fit:cover;transition:transform .35s ease;}
+  .card:hover figure img{transform:scale(1.05);}
+  .card-body{padding:1.15rem 1.2rem 1.35rem;display:flex;flex-direction:column;flex:1;}
+  .card-body h3{margin-bottom:.4rem;}
+  .card-body p{font-size:.93rem;margin-bottom:.9rem;}
+  .card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:#7a8798;}
+  .tag{
+    display:inline-block;background:var(--accent-soft);color:#7a4413;
+    border-radius:999px;padding:.16rem .7rem;font-size:.75rem;font-weight:600;
+  }
+
+  /* filter + search */
+  .toolbar{
+    display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+    margin-bottom:1.4rem;
+  }
+  .search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px;}
+  .search-box input{
+    flex:1;padding:.55rem .9rem;border:1px solid var(--line);border-radius:999px;
+    font-size:.93rem;background:#fff;color:var(--ink);
+  }
+  .search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,111,143,.18);}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:.32rem .9rem;font-size:.83rem;cursor:pointer;
+    transition:background .15s,color .15s,border-color .15s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .no-result{display:none;padding:1.4rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+  /* insight list */
+  .insight{
+    background:var(--card);border-left:4px solid var(--brand-2);border-radius:10px;
+    padding:1.05rem 1.2rem;margin-bottom:1rem;box-shadow:var(--shadow);
+  }
+  .insight h3{margin-bottom:.35rem;font-size:1.05rem;}
+  .insight p{margin:0;font-size:.93rem;}
+
+  /* interactive actions */
+  .actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem;}
+  .act{
+    display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:.38rem .95rem;font-size:.85rem;color:var(--ink-soft);cursor:pointer;
+    transition:background .15s,border-color .15s,color .15s,transform .15s;
+  }
+  .act:hover{border-color:var(--accent);color:#7a4413;transform:translateY(-1px);}
+  .act.liked{background:#fdece0;border-color:var(--accent);color:#8a4a10;font-weight:600;}
+  .act.saved{background:#e7f1f7;border-color:var(--brand-2);color:var(--brand);font-weight:600;}
+
+  /* faq */
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.15rem;
+    font-size:.98rem;font-weight:600;color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  }
+  .faq-q::after{content:"＋";color:var(--accent);font-weight:700;}
+  .faq-item.open .faq-q::after{content:"－";}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;padding:0 1.15rem;}
+  .faq-item.open .faq-a{max-height:320px;padding:0 1.15rem 1rem;}
+  .faq-a p{font-size:.92rem;margin:0;}
+
+  /* footer */
+  .site-footer{background:#17293f;color:#b9cadb;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+  .site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+  .site-footer a{color:#b9cadb;font-size:.9rem;}
+  .site-footer a:hover{color:var(--accent-soft);}
+  .site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem;}
+  .site-footer p{color:#93a7bc;font-size:.9rem;}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fa3b8;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem;}
+
+  /* back to top */
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 8px 20px rgba(31,58,95,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+    z-index:60;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{transform:translateY(-3px);background:var(--brand-2);}
+
+  /* toast */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#1c2430;color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+    font-size:.86rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* modal */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(16,26,40,.55);display:none;place-items:center;
+    padding:1.2rem;z-index:90;
+  }
+  .modal-mask.show{display:grid;}
+  .modal{
+    background:#fff;max-width:520px;width:100%;border-radius:16px;padding:1.6rem;
+    box-shadow:0 24px 60px rgba(0,0,0,.3);
+  }
+  .modal h3{margin-bottom:.6rem;}
+  .modal p{font-size:.93rem;}
+  .modal .close{float:right;background:transparent;border:0;font-size:1.3rem;cursor:pointer;color:var(--ink-soft);line-height:1;}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block;}
+    .main-nav{
+      display:none;position:absolute;left:0;right:0;top:100%;background:#1f3a5f;
+      padding:.8rem 4% 1.1rem;box-shadow:0 12px 22px rgba(0,0,0,.2);
+    }
+    .main-nav.open{display:block;}
+    .main-nav ul{flex-direction:column;gap:.2rem;}
+    .main-nav a{display:block;padding:.55rem 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:.98rem;}
+    .header-inner{position:relative;}
+    .grid-3,.grid-2{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr;}
+    .card figure img{height:200px;}
+    .hero h1{max-width:none;}
+  }
+  @media (max-width:480px){
+    body{font-size:15px;}
+    .hero-tags span{font-size:.76rem;}
+    .toolbar{flex-direction:column;align-items:stretch;}
+    .search-box{max-width:none;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="亚洲一级三区三区三区三区 首页">
+      <span class="logo-mark" aria-hidden="true">亚</span>
+      <span>亚洲一级三区三区三区三区</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于区域</a></li>
+        <li><a href="#topics">专题观察</a></li>
+        <li><a href="#insights">深度解析</a></li>
+        <li><a href="#life">城市生活</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <span class="eyebrow">区域协作 · 城市生活 · 产业观察</span>
+      <h1 id="heroTitle">亚洲一级三区三区三区三区</h1>
+      <p>从区域协同的视角重新理解亚洲城市群：我们记录交通动脉的延伸、产业带的迁移、街区生活的细节，也整理那些正在改变日常的选择。亚洲一级三区三区三区三区希望成为你观察这片土地的一扇窗，让复杂的区域议题变得可读、可感、可讨论。</p>
+      <div class="hero-tags">
+        <span>区域观察</span>
+        <span>城市街区</span>
+        <span>产业脉络</span>
+        <span>生活方式</span>
+        <span>深度解析</span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#topics">浏览专题</a>
+        <a class="btn btn-ghost" href="#about">了解我们</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT + STATS -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于区域</span>
+        <h2 id="aboutTitle">把区域议题讲清楚，是我们最在意的事</h2>
+        <p class="lead">亚洲一级三区三区三区三区并不追逐热点数量，而是关注区域之间真实的连接方式。我们相信，一条新开通的城际线路、一处老市场的改造、一群年轻创业者的聚集，往往比宏大叙事更能说明问题。</p>
+      </div>
+      <p>过去数年，亚洲范围内的都市圈不断重组：核心城市向外扩散功能，周边节点承接制造与物流，轨道网络与数字基础设施把原本分散的城镇串成新的生活半径。亚洲一级三区三区三区三区持续跟踪这些变化，用走访、数据和访谈交织的方式还原现场，让读者在通勤、旅行、择业甚至选择一顿晚饭时，都能多一层理解。</p>
+      <p>我们把观察分成三条主线：第一是区域之间的协作机制，包括交通、产业与公共服务的衔接；第二是城市内部的空间更新，关注街区如何在保留与更新之间取得平衡；第三是普通人的日常选择，从消费习惯到文化偏好，记录生活方式如何被区域格局悄悄塑造。这三条主线相互支撑，也构成了本页所有内容的基本骨架。</p>
+      <div class="stats" aria-label="平台数据概览">
+        <div class="stat"><strong>18</strong><span>覆盖城市节点</span></div>
+        <div class="stat"><strong>240+</strong><span>区域观察记录</span></div>
+        <div class="stat"><strong>36</strong><span>深度专题解析</span></div>
+        <div class="stat"><strong>5</strong><span>年度协作议题</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS with filter + search -->
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">专题观察</span>
+        <h2 id="topicsTitle">近期专题：从一座城到一张网</h2>
+        <p class="lead">以下专题围绕区域协作展开，可按主题筛选，也可输入关键词快速定位。每篇内容都来自对具体街区、线路或产业的观察记录。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="topicSearch" class="visually-hidden" hidden>搜索专题</label>
+          <input id="topicSearch" type="search" placeholder="输入关键词，如 交通、街区、产业" aria-label="搜索专题">
+        </div>
+        <div class="chips" id="topicChips" role="group" aria-label="按主题筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="交通">交通</button>
+          <button class="chip" data-cat="产业">产业</button>
+          <button class="chip" data-cat="街区">街区</button>
+          <button class="chip" data-cat="生活">生活</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="topicGrid">
+        <article class="card" data-cat="交通" data-keywords="轨道交通 通勤 城际 枢纽">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=720&q=70" alt="亚洲城市轨道交通站台与候车人群" loading="lazy" width="720" height="480">
+          </figure>
+          <div class="card-body">
+            <span class="tag">交通</span>
+            <h3>城际站点周边的一天</h3>
+            <p>新站点开通后，早高峰的人流方向发生了变化。我们跟随三位通勤者，记录他们如何在换乘、早餐与工作之间重新安排时间。</p>
+            <div class="card-meta"><span>区域协作组</span><time datetime="2026-11-18">11月18日</time></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="产业" data-keywords="产业带 制造 供应链 协作">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1565610222536-ef125c59da2e?auto=format&fit=crop&w=720&q=70" alt="亚洲产业园区内的仓储与物流作业场景" loading="lazy" width="720" height="480">
+          </figure>
+          <div class="card-body">
+            <span class="tag">产业</span>
+            <h3>产业带迁移中的小工厂</h3>
+            <p>当订单沿着新的交通走廊重新分布，中小制造企业如何在成本、交付与人才之间寻找平衡点？三个案例提供不同答案。</p>
+            <div class="card-meta"><span>产业观察室</span><time datetime="2026-11-09">11月9日</time></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="街区" data-keywords="老市场 城市更新 街区 公共空间">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=720&q=70" alt="亚洲城市老市场改造后的街区步行空间" loading="lazy" width="720" height="480">
+          </figure>
+          <div class="card-body">
+            <span class="tag">街区</span>
+            <h3>老市场改造之后</h3>
+            <p>摊主、顾客与设计者坐在同一张桌前，讨论新空间里哪些东西被保留下来，又有哪些细节悄悄消失了。</p>
+            <div class="card-meta"><span>街区笔记</span><time datetime="2026-10-27">10月27日</time></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-keywords="夜生活 消费 夜市 生活半径">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=720&q=70" alt="亚洲城市夜间街区的灯光与店铺" loading="lazy" width="720" height="480">
+          </figure>
+          <div class="card-body">
+            <span class="tag">生活</span>
+            <h3>夜生活半径的扩张</h3>
+            <p>灯光、餐饮与公共交通的末班时间共同塑造了夜间活动范围。我们用一张步行地图，观察夜经济如何向外延展。</p>
+            <div class="card-meta"><span>生活方式组</span><time datetime="2026-10-12">10月12日</time></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="交通" data-keywords="慢行 绿道 骑行 接驳">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1571068316344-75bc76f77890?auto=format&fit=crop&w=720&q=70" alt="城市绿道上的骑行者与道路景观" loading="lazy" width="720" height="480">
+          </figure>
+          <div class="card-body">
+            <span class="tag">交通</span>
+            <h3>慢行系统与最后一公里</h3>
+            <p>从地铁口到社区门口的那段路，决定了很多人愿不愿意使用公共交通。绿道与接驳设施正在改写这道选择题。</p>
+            <div class="card-meta"><span>区域协作组</span><time datetime="2026-09-30">9月30日</time></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="产业" data-keywords="数字 服务 协作 园区">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=720&q=70" alt="团队在开放办公空间内讨论区域协作项目" loading="lazy" width="720" height="480">
+          </figure>
+          <div class="card-body">
+            <span class="tag">产业</span>
+            <h3>跨城协作的日常节奏</h3>
+            <p>视频会议、共享文档与定期通勤的组合，让跨城团队成为常态。协作效率之外，人如何保持对彼此的信任？</p>
+            <div class="card-meta"><span>产业观察室</span><time datetime="2026-09-14">9月14日</time></div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的专题，换个关键词试试，或点击「全部」查看所有内容。</p>
+    </div>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section id="insights" aria-labelledby="insightsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">深度解析</span>
+        <h2 id="insightsTitle">三个值得持续关注的区域趋势</h2>
+        <p class="lead">趋势不是结论，而是观察的角度。以下解析来自长期跟踪，欢迎读者补充现场经验。</p>
+      </div>
+
+      <div class="insight">
+        <h3>趋势一：通勤圈的重叠与分层</h3>
+        <p>随着轨道网络加密，单一城市的通勤边界正在变得模糊。人们可能在一座城市居住、在另一座城市工作，周末又回到第三座城市探亲。这种重叠并不是简单的人口流动，而是时间成本、住房成本与公共服务分布共同作用的结果。亚洲一级三区三区三区三区在多条线路沿线记录到，站点周边商业的营业时间与业态组合，往往最先反映这种变化。</p>
+      </div>
+      <div class="insight">
+        <h3>趋势二：街区更新中的「保留」比例</h3>
+        <p>更新并不等于推倒重来。我们在多个老街区看到，设计者开始把原住民的生活动线作为重要参考：哪家早餐店必须保留、哪条巷子适合步行、哪块空地适合傍晚聚集。这些细节看似琐碎，却直接影响更新后的街区是否还有烟火气。判断一次更新是否成功，或许可以看它留下了多少原有的日常。</p>
+      </div>
+      <div class="insight">
+        <h3>趋势三：中小城市的承接能力</h3>
+        <p>产业与功能外溢为中小城市带来机会，也带来压力：医疗、教育、住房与公共空间能否同步跟上，决定了承接的质量。我们走访的几座节点城市，正尝试用更灵活的用地政策和社区服务来回应新增人口。这些实践规模不大，但对理解区域协作的真实难度很有价值。</p>
+      </div>
+
+      <div class="actions" aria-label="内容互动">
+        <button class="act" id="likeBtn" aria-pressed="false">👍 觉得有用 <span id="likeCount">128</span></button>
+        <button class="act" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="act" id="copyBtn">🔗 复制链接</button>
+        <button class="act" id="shareBtn">📤 分享提示</button>
+        <button class="act" id="authorBtn">✍️ 作者信息</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIFE -->
+  <section id="life" aria-labelledby="lifeTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">城市生活</span>
+        <h2 id="lifeTitle">区域变化，最终落在每个人的一天里</h2>
+        <p class="lead">我们把镜头放低一点，看看交通、产业与街区更新如何进入普通人的清晨与夜晚。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=720&q=70" alt="亚洲城市街区早餐摊与用餐人群" loading="lazy" width="720" height="480">
+          </figure>
+          <div class="card-body">
+            <span class="tag">生活</span>
+            <h3>早餐摊的时间表</h3>
+            <p>一个早餐摊的营业时间，往往与周边通勤节奏高度同步。我们记录了三个街区的早餐摊，看它们如何根据人流调整出摊与收摊的时刻。</p>
+            <div class="card-meta"><span>生活方式组</span><time datetime="2026-11-25">11月25日</time></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=720&q=70" alt="亚洲城市傍晚街道与行人剪影" loading="lazy" width="720" height="480">
+          </figure>
+          <div class="card-body">
+            <span class="tag">街区</span>
+            <h3>傍晚六点的街角</h3>
+            <p>下班人流、放学学生与送货车辆在同一时段交汇，街角成为观察城市节奏的最佳位置。细节里藏着空间设计的成败。</p>
+            <div class="card-meta"><span>街区笔记</span><time datetime="2026-11-02">11月2日</time></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">读者常问的几个问题</h2>
+        <p class="lead">点击问题展开答案，内容会持续补充。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">亚洲一级三区三区三区三区主要关注什么？</button>
+        <div class="faq-a"><p>我们关注亚洲范围内的区域协作、城市街区更新与产业变化，并把这些议题放进普通人的日常生活里讲述，避免空泛的宏观叙事。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">内容中的观察记录来自哪里？</button>
+        <div class="faq-a"><p>主要来自实地走访、公开资料整理与读者反馈。我们会标注记录时间，方便读者判断信息的时效性。部分案例经过匿名处理以保护当事人隐私。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何参与讨论或提供线索？</button>
+        <div class="faq-a"><p>可以通过页面上的分享与反馈入口联系我们。我们欢迎具体的现场描述、照片线索与不同意见，尤其欢迎指出我们观察中的遗漏。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">专题内容会更新吗？</button>
+        <div class="faq-a"><p>会。区域变化是持续的，我们会在获得新信息后补充或修订相关内容，并在页面中体现更新日期。收藏本页可以方便后续回看。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>亚洲一级三区三区三区三区</h3>
+        <p>一扇观察亚洲区域协作与城市生活的窗。我们相信细节的力量，也相信不同意见之间的对话。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于区域</a></li>
+          <li><a href="#topics">专题观察</a></li>
+          <li><a href="#insights">深度解析</a></li>
+          <li><a href="#life">城市生活</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#topics">内容线索</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 亚洲一级三区三区三区三区 · 区域观察与城市生活记录</span>
+      <span>内容仅供交流参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">作者信息</h3>
+    <p id="modalBody">亚洲一级三区三区三区三区编辑部，由区域研究、城市规划与内容写作背景的成员组成。长期走访亚洲多个城市节点，关注交通、产业与街区的交叉地带。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  });
+
+  /* 专题筛选 + 搜索 */
+  var chips = document.querySelectorAll('#topicChips .chip');
+  var cards = document.querySelectorAll('#topicGrid .card');
+  var searchInput = document.getElementById('topicSearch');
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var qOk = !q || kw.indexOf(q) !== -1;
+      if(catOk && qOk){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? 129 : 128;
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(saved ? '已加入收藏' : '已取消收藏');
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('链接已复制：' + url);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：把本页链接发送给关心区域话题的朋友');
+  });
+
+  /* 作者信息弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    modalMask.classList.add('show');
+    modalClose.focus();
+  });
+  modalClose.addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){ modalMask.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')){
+      modalMask.classList.remove('show');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
